@@ -1,0 +1,10 @@
+How many casual leaves are allowed?
+How many sick leaves are provided?
+Can sick leave be carried forward?
+What is the minimum password length?
+How often must passwords be changed?
+Is MFA required?
+How many work-from-home days are allowed?
+What are the core working hours?
+What benefits are provided to employees?
+What happens during a security incident?
